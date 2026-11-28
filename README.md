@@ -46,7 +46,7 @@ Application: https://www.saucedemo.com/
 
 ## Tester
 
-Name:
+Name: Razan Ali
 
 ## Project status
 
